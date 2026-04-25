@@ -432,6 +432,7 @@ public struct Image : View, Renderable, Equatable {
         switch symbolName {
         case "person.crop.square": return "Icons.Outlined.AccountBox" //􀉹
         case "person.crop.circle": return "Icons.Outlined.AccountCircle" //􀉭
+        case "link": return "Icons.Outlined.Link"
         case "plus.circle.fill": return "Icons.Outlined.AddCircle" //􀁍
         case "plus": return "Icons.Outlined.Add" //􀅼
         case "arrow.left": return "Icons.Outlined.ArrowBack" //􀄪
